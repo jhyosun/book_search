@@ -3,7 +3,7 @@
 
 ### 🔹 프로젝트 개요
 
-![image.png](image.png)
+![image.png](images/image.png)
 
 HTML, CSS, JavaScript로 구현한 카카오 책 검색 웹페이지를 대상으로 기능 테스트를 수행하였다. 검색, 결과 출력, 페이지 이동, 상태 표시, API 응답 상태코드 및 응답시간 측정 기능 테스트 케이스를 설계하고 검증하였다.
 
@@ -188,7 +188,7 @@ else:
     print("응답시간을 계산할 수 없습니다. 모든 요청이 실패했습니다.")
 ```
 
-![image.png](image%201.png)
+![image.png](images/image%201.png)
 
 ### 🔹 결함 리포트
 
@@ -203,7 +203,7 @@ else:
 ## 스크린샷
 
 ### defect_1_1
-![image.png](image%202.png)
+![image.png](images/image%202.png)
 
 ---
 
